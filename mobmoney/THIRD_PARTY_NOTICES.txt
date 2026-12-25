@@ -1,7 +1,0 @@
-Head models (src/main/resources/assets/mobmoney/heads/models.json) are derived from
-the "Heads" mod by Mrbysco (https://github.com/Mrbysco/Heads), licensed under the MIT License.
-The MIT License permits use, copying, modification and distribution provided this notice is kept.
-
-The names of the vanilla model parts used for heads without a Heads model (VanillaHeads.java)
-were taken from the "All The Heads" mod by Fuzs (https://github.com/Fuzss/alltheheads), MPL-2.0.
-No code from that mod is included.
