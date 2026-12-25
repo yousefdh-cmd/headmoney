@@ -41,7 +41,7 @@ public final class Prices {
         base(10, "oak_log", "spruce_log", "birch_log", "jungle_log", "acacia_log", "dark_oak_log", "mangrove_log", "cherry_log", "crimson_stem", "warped_stem", "wheat", "carrot", "potato", "beetroot", "apple", "melon_slice", "pumpkin", "ice", "white_wool", "soul_sand", "soul_soil", "crimson_nylium", "warped_nylium", "cocoa_beans", "big_dripleaf", "spore_blossom", "azalea", "flowering_azalea", "shroomlight", "crimson_fungus", "warped_fungus", "mushroom_stem", "red_mushroom_block", "brown_mushroom_block", "glow_berries", "magma_block", "warped_wart_block", "carved_pumpkin");
         base(15, "sea_pickle");
         base(20, "bone", "string", "feather", "egg", "spider_eye", "ink_sac", "redstone", "glowstone_dust", "nether_wart", "chorus_fruit", "sculk", "rabbit_hide", "tropical_fish", "pufferfish");
-        base(25, "coal", "charcoal", "beef", "porkchop", "chicken", "mutton", "rabbit", "cod", "salmon", "sculk_vein");
+        base(15, "coal", "charcoal", "beef", "porkchop", "chicken", "mutton", "rabbit", "cod", "salmon", "sculk_vein");
         base(40, "raw_copper", "copper_ingot", "leather", "gunpowder", "slime_ball", "quartz", "lapis_lazuli", "honeycomb", "amethyst_shard", "prismarine_shard", "obsidian", "cobweb", "glow_ink_sac");
         base(60, "prismarine_crystals", "chorus_flower");
         base(100, "emerald", "rabbit_foot", "wind_charge", "crying_obsidian");
@@ -61,7 +61,7 @@ public final class Prices {
         base(8000, "ancient_debris", "netherite_scrap");
         base(20000, "shulker_shell", "wither_skeleton_skull");
         base(30000, "heart_of_the_sea", "trident", "dragon_head");
-        base(40000, "totem_of_undying", "netherite_upgrade_smithing_template", "mace");
+        base(40000, "totem_of_undying", "netherite_upgrade_smithing_template");
         base(300000, "nether_star", "enchanted_golden_apple");
         // الأشياء التي حددتها أنت: لا تغيير
         base(3000000, "heavy_core");
@@ -69,20 +69,20 @@ public final class Prices {
         base(500000000, "dragon_egg");
 
         // الخامات: السعر حسب ندرة البلوك (وهو أغلى مما يسقطه حتى مع Fortune III). الديبسلايت أغلى قليلا
-        base(150, "coal_ore", "gilded_blackstone");
-        base(180, "deepslate_coal_ore");
-        base(200, "nether_quartz_ore");
-        base(300, "copper_ore");
+        base(25, "coal_ore", "gilded_blackstone");
+        base(18000, "deepslate_coal_ore");
+        base(20, "nether_quartz_ore");
+        base(30, "copper_ore");
         base(350, "deepslate_copper_ore");
-        base(400, "nether_gold_ore");
-        base(600, "iron_ore", "lapis_ore", "redstone_ore", "amethyst_cluster");
-        base(700, "deepslate_iron_ore", "deepslate_lapis_ore", "deepslate_redstone_ore");
-        base(1200, "gold_ore");
-        base(1500, "deepslate_gold_ore");
+        base(40, "nether_gold_ore");
+        base(75, "iron_ore", "lapis_ore", "redstone_ore", "amethyst_cluster");
+        base(80, "deepslate_iron_ore", "deepslate_lapis_ore", "deepslate_redstone_ore");
+        base(150, "gold_ore");
+        base(200, "deepslate_gold_ore");
         base(8000, "emerald_ore");          // نادر جدا: يتولد فقط في الجبال
-        base(12000, "deepslate_emerald_ore");
-        base(25000, "diamond_ore");
-        base(30000, "deepslate_diamond_ore");
+        base(1200000, "deepslate_emerald_ore");
+        base(2500, "diamond_ore");
+        base(3000, "deepslate_diamond_ore");
 
         // أشياء نادرة حسب مكان وجودها
         base(150, "torchflower", "pitcher_plant");           // لا تأتي إلا من السنيفر
